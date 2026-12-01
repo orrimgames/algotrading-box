@@ -8,7 +8,7 @@
     },
     "hl_book": {
       "ok": true,
-      "secs": 0.06
+      "secs": 0.04
     },
     "hl_predicted_funding": {
       "ok": true,
@@ -16,9 +16,9 @@
     },
     "price_ticker": {
       "ok": true,
-      "secs": 0.26
+      "secs": 0.17
     }
   },
-  "last_run": "2026-12-01T22:00:20Z",
-  "runs": 4328
+  "last_run": "2026-12-01T22:05:12Z",
+  "runs": 4329
 }
