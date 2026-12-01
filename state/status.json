@@ -12,13 +12,13 @@
     },
     "hl_predicted_funding": {
       "ok": true,
-      "secs": 0.0
+      "secs": 0.25
     },
     "price_ticker": {
       "ok": true,
       "secs": 0.19
     }
   },
-  "last_run": "2026-12-01T05:40:13Z",
-  "runs": 4131
+  "last_run": "2026-12-01T05:45:12Z",
+  "runs": 4132
 }
