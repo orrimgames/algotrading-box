@@ -1,7 +1,7 @@
 # algotrading-box status
 
-- box last ran: **2026-12-07T21:30:16Z** (UTC)
-- total runs: 6054 since 2026-11-16T23:20:36Z
+- box last ran: **2026-12-07T21:35:13Z** (UTC)
+- total runs: 6055 since 2026-11-16T23:20:36Z
 - cadence target: every 5 min (GitHub cron can lag under load)
 
 | job | ok | secs | error |
@@ -9,4 +9,4 @@
 | heartbeat | True | 0.01 |  |
 | hl_book | True | 0.45 |  |
 | hl_predicted_funding | True | 0.0 |  |
-| price_ticker | True | 0.22 |  |
+| price_ticker | True | 0.18 |  |
