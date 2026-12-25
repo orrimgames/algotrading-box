@@ -2,11 +2,11 @@
   "first_run": "2026-11-16T23:20:36Z",
   "jobs": {
     "heartbeat": {
-      "beats": 11042
+      "beats": 11043
     },
     "hl_book": {
-      "candle_tries": 0,
-      "candles": "pending",
+      "candle_tries": 1,
+      "candles": "done",
       "coins": [
         "BTC",
         "ETH",
@@ -131,7 +131,7 @@
       ],
       "cycle": "20261225_01",
       "errs": 0,
-      "last_done": "20261224_19: 13 snapshots, 1560 book rows, 8156 candle rows, 0 errors",
+      "last_done": "20261225_01: 13 snapshots, 1560 book rows, 8112 candle rows, 0 errors",
       "rows": 1560,
       "snaps": 13,
       "t_hour": 1798160400,
@@ -144,13 +144,13 @@
     },
     "price_ticker": {
       "last_prices": {
-        "BTC": 49528.34,
-        "ETH": 1569.0,
-        "SOL": 61.5,
-        "ts": "2026-12-25T02:00:40Z"
+        "BTC": 49587.42,
+        "ETH": 1571.01,
+        "SOL": 61.59,
+        "ts": "2026-12-25T02:08:36Z"
       }
     }
   },
-  "last_run": "2026-12-25T02:00:39Z",
-  "runs": 11042
+  "last_run": "2026-12-25T02:05:16Z",
+  "runs": 11043
 }
