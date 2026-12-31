@@ -4,11 +4,11 @@
   "jobs": {
     "heartbeat": {
       "ok": true,
-      "secs": 0.01
+      "secs": 0.0
     },
     "hl_book": {
       "ok": true,
-      "secs": 46.58
+      "secs": 40.87
     },
     "hl_predicted_funding": {
       "ok": true,
@@ -16,9 +16,9 @@
     },
     "price_ticker": {
       "ok": true,
-      "secs": 0.38
+      "secs": 0.18
     }
   },
-  "last_run": "2026-12-31T13:00:18Z",
-  "runs": 12916
+  "last_run": "2026-12-31T13:05:19Z",
+  "runs": 12917
 }
